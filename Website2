@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমার প্রথম ওয়েবসাইট | শেখা ও শেয়ার</title>
+    <meta name="description" content="এটি একটি ছোট ওয়েবসাইট যা মোবাইল দিয়ে তৈরি। এখানে আমরা শিক্ষামূলক কনটেন্ট, ছবি ও তথ্য শেয়ার করি।">
+    <meta name="keywords" content="ওয়েবসাইট, শিক্ষামূলক, ছবি, তথ্য, মোবাইল ওয়েবসাইট">
+    <meta name="author" content="Md Shanto">
+    <!-- Google verification -->
+    <meta name="google-site-verification" content="your-verification-code-here">
+    
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; }
+        header { background:#4CAF50; color:white; padding:20px; text-align:center; }
+        nav { background:#333; overflow:hidden; }
+        nav a { float:left; display:block; color:white; text-align:center; padding:14px 16px; text-decoration:none; }
+        nav a:hover { background:#ddd; color:black; }
+        section { padding:20px; }
+        footer { background:#333; color:white; text-align:center; padding:10px; }
+        img { max-width:100%; height:auto; }
+        h1, h2 { margin:10px 0; }
+        p { line-height:1.6; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>আমার ওয়েবসাইট</h1>
+        <p>শেখা ও শেয়ার করা সহজ!</p>
+    </header>
+
+    <nav>
+        <a href="#home">হোম</a>
+        <a href="#about">আমাদের সম্পর্কে</a>
+        <a href="#contact">যোগাযোগ</a>
+    </nav>
+
+    <section id="home">
+        <h2>হোম পেজ</h2>
+        <p>স্বাগতম! এটি আমার প্রথম ওয়েবসাইট। এখানে আমি ছবি, লেখা ও তথ্য শেয়ার করি।</p>
+        <img src="https://via.placeholder.com/400x200" alt="Demo Image">
+    </section>
+
+    <section id="about">
+        <h2>আমাদের সম্পর্কে</h2>
+        <p>আমাদের ওয়েবসাইট শিক্ষামূলক এবং ব্যবহারকারী বান্ধব। আমরা মোবাইল ব্যবহারকারীদের জন্য সহজ ইন্টারফেস তৈরি করেছি।</p>
+    </section>
+
+    <section id="contact">
+        <h2>যোগাযোগ</h2>
+        <p>ইমেইল: example@email.com</p>
+        <p>ফোন: +880 1234 567890</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Md Shanto | সকল অধিকার সংরক্ষিত
+    </footer>
+</body>
+</html>
